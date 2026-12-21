@@ -1,7 +1,8 @@
-# Infraestructura 2 – Seguridad de Redes
+# Infraestructura de acceso remoto seguro mediante FortiGate, Jump Server y RemoteApp
+
+Implementación de una infraestructura de acceso remoto seguro con FortiGate, Cisco y Windows Server 2022 en GNS3, integrando VPN IPsec, Jump Server, RemoteApp, RDWeb, segmentación VLAN y control de acceso basado en privilegios.
+
 ## Estudiante: Merolyn Mejía  
-## Matrícula: 2025-0827  
-## Asignatura: Seguridad de Redes
 
 ---
 
